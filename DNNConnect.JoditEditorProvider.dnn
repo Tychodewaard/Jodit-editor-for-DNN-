@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <dotnetnuke type="Package" version="9.0">
   <packages>
-    <package name="DNNConnect.JoditEditorProvider" type="Provider" version="1.0.0">
+    <package name="DNNConnect.JoditEditorProvider" type="Provider" version="1.1.0">
       <friendlyName>Jodit HTML Editor Provider</friendlyName>
       <description>A Jodit WYSIWYG HTML Editor Provider for DNN Platform</description>
       <iconFile>~/Providers/HtmlEditorProviders/DNNConnect.Jodit/Images/jodit-icon.png</iconFile>
